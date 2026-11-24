@@ -15,3 +15,8 @@ use Illuminate\Support\Facades\Route;
 
 Route::get('/index', [MainController::class, 'index'])
  ->name("index");
+
+ Route::get('/index', [MainController::class, 'index'])
+ ->name("index");
+ Route::get('/photos', [MainController::class, 'photos'])
+ ->name("photos");

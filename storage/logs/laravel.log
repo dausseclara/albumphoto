@@ -678,3 +678,407 @@
 #2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-6f00138a77528e34.php(433): class@anonymous->all()
 #3 {main}
 "} 
+[2026-11-24 08:18:07] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-aa3b107a2a772787.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-aa3b107a2a772787.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-aa3b107a2a772787.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-aa3b107a2a772787.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:18:08] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-7f27976974c82e95.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-7f27976974c82e95.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-7f27976974c82e95.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:21:15] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c5cbc9e34428f0cd.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c5cbc9e34428f0cd.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c5cbc9e34428f0cd.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c5cbc9e34428f0cd.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:21:15] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-f761c85e59ce9087.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-f761c85e59ce9087.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-f761c85e59ce9087.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:21:18] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-2901e57d5e7966d7.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-2901e57d5e7966d7.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-2901e57d5e7966d7.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-2901e57d5e7966d7.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:21:18] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-af8f185776474b70.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-af8f185776474b70.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-af8f185776474b70.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:25:36] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-fe3c416c3576b03a.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-fe3c416c3576b03a.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-fe3c416c3576b03a.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-fe3c416c3576b03a.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:25:37] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b0fe9da2e3829169.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b0fe9da2e3829169.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b0fe9da2e3829169.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:25:46] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a871073c58513e94.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a871073c58513e94.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a871073c58513e94.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a871073c58513e94.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:25:47] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a7909d83ef8deda6.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a7909d83ef8deda6.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a7909d83ef8deda6.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:25:49] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b4c5671f42a27896.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b4c5671f42a27896.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b4c5671f42a27896.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b4c5671f42a27896.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:25:49] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-55dcbbaa6743218d.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-55dcbbaa6743218d.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-55dcbbaa6743218d.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:25:52] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c715dd3f06f7fe79.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c715dd3f06f7fe79.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c715dd3f06f7fe79.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c715dd3f06f7fe79.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:25:53] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-3011a6290d3df10d.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-3011a6290d3df10d.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-3011a6290d3df10d.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:25:56] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a5607bb9e5068ab4.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a5607bb9e5068ab4.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a5607bb9e5068ab4.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a5607bb9e5068ab4.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:25:57] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-cb820a5db991dfb2.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-cb820a5db991dfb2.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-cb820a5db991dfb2.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:25:59] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b055ce100659fcfb.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b055ce100659fcfb.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b055ce100659fcfb.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b055ce100659fcfb.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:25:59] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-7833331a700ece17.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-7833331a700ece17.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-7833331a700ece17.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:26:00] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-d26864f3124f86a0.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-d26864f3124f86a0.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-d26864f3124f86a0.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-d26864f3124f86a0.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:26:07] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-387c44d7d52bf875.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-387c44d7d52bf875.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-387c44d7d52bf875.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-387c44d7d52bf875.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:26:08] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-54cae4edb3a5e19e.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-54cae4edb3a5e19e.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-54cae4edb3a5e19e.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:27:08] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-1ebde2896ed278d2.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-1ebde2896ed278d2.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-1ebde2896ed278d2.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-1ebde2896ed278d2.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:27:08] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-d1b39e5b1d07a54c.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-d1b39e5b1d07a54c.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-d1b39e5b1d07a54c.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:27:11] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-2e1b0ecd8397ac8a.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-2e1b0ecd8397ac8a.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-2e1b0ecd8397ac8a.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-2e1b0ecd8397ac8a.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:27:11] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c079537cce98976c.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c079537cce98976c.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c079537cce98976c.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:27:55] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-90853d2066d967f9.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-90853d2066d967f9.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-90853d2066d967f9.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-90853d2066d967f9.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:27:56] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-3003c567c03c57b9.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-3003c567c03c57b9.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-3003c567c03c57b9.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:27:58] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-012414398093cfe3.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-012414398093cfe3.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-012414398093cfe3.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-012414398093cfe3.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:27:59] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-ac460a570f248127.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-ac460a570f248127.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-ac460a570f248127.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:29:45] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-5e7be4c92d9208a7.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-5e7be4c92d9208a7.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-5e7be4c92d9208a7.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-5e7be4c92d9208a7.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:29:45] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-88e4ffb10e11daac.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-88e4ffb10e11daac.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-88e4ffb10e11daac.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:30:08] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-98e918d0eda17c6b.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-98e918d0eda17c6b.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-98e918d0eda17c6b.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-98e918d0eda17c6b.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:30:20] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-472328d82f389fd1.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-472328d82f389fd1.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-472328d82f389fd1.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:30:37] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-bcbf18c7d89c5e56.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-bcbf18c7d89c5e56.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-bcbf18c7d89c5e56.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-bcbf18c7d89c5e56.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:30:38] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-cceea74ced804e9a.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-cceea74ced804e9a.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-cceea74ced804e9a.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:30:39] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b23f8317485a2fe1.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b23f8317485a2fe1.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b23f8317485a2fe1.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b23f8317485a2fe1.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:30:39] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-9cad0a7dfd0ab54e.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-9cad0a7dfd0ab54e.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-9cad0a7dfd0ab54e.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:30:41] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-4e0c75f19b16c705.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-4e0c75f19b16c705.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-4e0c75f19b16c705.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-4e0c75f19b16c705.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:30:42] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c97d198fd2540d0a.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c97d198fd2540d0a.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c97d198fd2540d0a.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-c97d198fd2540d0a.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:30:43] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-46cedfa2a23b8b36.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-46cedfa2a23b8b36.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-46cedfa2a23b8b36.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:30:45] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b226ac927b6dccde.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b226ac927b6dccde.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b226ac927b6dccde.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-b226ac927b6dccde.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:30:45] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-be92633fc0cea363.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-be92633fc0cea363.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-be92633fc0cea363.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:30:46] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-4df9305399b70dd5.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-4df9305399b70dd5.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-4df9305399b70dd5.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-4df9305399b70dd5.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:30:46] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-0b48ea38e8a6f071.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-0b48ea38e8a6f071.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-0b48ea38e8a6f071.php(433): class@anonymous->all()
+#3 {main}
+"} 
+[2026-11-24 08:30:47] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-d1483188cf985e11.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-d1483188cf985e11.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-d1483188cf985e11.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-d1483188cf985e11.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:30:48] local.ERROR: Call to undefined function str() {"exception":"[object] (Error(code: 0): Call to undefined function str() at /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a69630eea8541c93.php:353)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a69630eea8541c93.php(256): class@anonymous->findViews('/Applications/M...')
+#1 [internal function]: class@anonymous->{closure}('/Applications/M...', 0)
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Collection.php(695): array_map(Object(Closure), Array, Array)
+#3 /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Collections/Traits/EnumeratesValues.php(354): Illuminate\\Support\\Collection->map(Object(Closure))
+#4 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a69630eea8541c93.php(256): Illuminate\\Support\\Collection->flatMap(Object(Closure))
+#5 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-a69630eea8541c93.php(365): class@anonymous->getAllViews()
+#6 {main}
+"} 
+[2026-11-24 08:30:48] local.ERROR: Call to undefined method Illuminate\View\Compilers\BladeCompiler::getAnonymousComponentNamespaces() {"exception":"[object] (Error(code: 0): Call to undefined method Illuminate\\View\\Compilers\\BladeCompiler::getAnonymousComponentNamespaces() at /Applications/MAMP/htdocs/MMI2/albumphoto/vendor/laravel/framework/src/Illuminate/Support/Facades/Facade.php:261)
+[stacktrace]
+#0 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-3affba949dbd8957.php(226): Illuminate\\Support\\Facades\\Facade::__callStatic('getAnonymousCom...', Array)
+#1 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-3affba949dbd8957.php(76): class@anonymous->getAnonymousNamespaced()
+#2 /Applications/MAMP/htdocs/MMI2/albumphoto/storage/framework/lsp-3affba949dbd8957.php(433): class@anonymous->all()
+#3 {main}
+"} 

@@ -12,4 +12,10 @@ class MainController extends Controller
         return view('index');
     }
 
+        public function photos()
+    {
+        $photos = DB::select("SELECT * FROM photos");
+        return view('photos', compact("photos"));
+    }
+
 }
